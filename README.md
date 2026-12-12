@@ -12,7 +12,7 @@ I’m a software engineering undergraduate at Beijing University of Technology (
 | [AquaSim](https://github.com/BlackDuomu/AquaSim) | Led data preparation and model implementation for 3D ocean reconstruction. I extracted training patches and used Optuna to tune physical constraints. |
 | [War and Peace](https://github.com/BlackDuomu/War-and-Peace) | Wrote a C++ and Qt grand-strategy board game, including the map, province and troop logic, and computer opponent. |
 | [BJUTDog](https://github.com/BlackDuomu/BJUTDog) and [Java service](https://github.com/BlackDuomu/BJUTDog_backend) | Built the HarmonyOS client and Java backend for a campus ordering prototype. |
-| [BJUTLink](https://github.com/BlackDuomu/bjutlink) | Implemented profile discovery and messaging for a campus social website. |
+| [BJUTLink (FriendZone)](https://github.com/BlackDuomu/bjutlink) | Built a campus social website for my database course using Spring Boot and MySQL. Students can discover profiles, send friend requests, and exchange messages. |
 
 ## Research and recognition
 
