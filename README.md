@@ -1,21 +1,28 @@
 # Hanyao Zhang
 
-I’m a software engineering undergraduate at Beijing University of Technology (2023–2027). I work on machine learning and software engineering, with an interest in taking models from data collection and training to usable applications.
+I’m a software engineering undergraduate at Beijing University of Technology (2023–2027). I work on wearable sensing, machine learning and the software that connects models to mobile apps.
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
-| [MySport](https://github.com/BlackDuomu/MySport) and [Posture Recognition](https://github.com/BlackDuomu/Posture-Recognition) | Led a student team building a tennis swing analysis prototype. Developed wearable IMU capture and helped design the video and IMU modeling workflow. |
-| [AquaSim](https://github.com/BlackDuomu/AquaSim) | Organized the engineering archive and training workflow for 3D reconstruction of coastal ocean fields. |
+| [MySport](https://github.com/BlackDuomu/MySport) and [Posture Recognition](https://github.com/BlackDuomu/Posture-Recognition) | Led a five-person team building a tennis swing analyzer. I developed the watch app, aligned IMU recordings with video and helped integrate model inference with the Android app. |
+| [AquaSim](https://github.com/BlackDuomu/AquaSim) | Led data preparation and model implementation for 3D ocean reconstruction. I extracted training patches and used Optuna to tune physical constraints. |
 | [War and Peace](https://github.com/BlackDuomu/War-and-Peace) | Wrote a C++ and Qt grand-strategy board game, including the map, province and troop logic, and computer opponent. |
 | [BJUTDog](https://github.com/BlackDuomu/BJUTDog) and [Java service](https://github.com/BlackDuomu/BJUTDog_backend) | Built the HarmonyOS client and Java backend for a campus ordering prototype. |
 | [BJUTLink](https://github.com/BlackDuomu/bjutlink) | Implemented profile discovery and messaging for a campus social website. |
 
+## Research and recognition
+
+- **2026 · AquaSim** — Second Prize in the Beijing undergraduate division of the National College Student Statistical Modeling Competition.
+- **2025 · MySport** — First Prize in the Innovation Track of the Huawei ICT Competition at BJUT’s campus selection.
+- **2025 · [BenCao](https://arxiv.org/abs/2510.17415)** — Co-authored the preprint. I prepared a text corpus and wrote Python scripts to evaluate the model’s answers.
+
 ## Technologies
 
-Python, PyTorch, Java, Spring Boot, Kotlin, ArkTS, C++, and Qt.
+Python, PyTorch, Java, Spring Boot, SQL, Kotlin, ArkTS, C++, and Qt.
 
 ## Portfolio
 
 [Personal portfolio](https://blackduomu.github.io/portfolio/)
+
