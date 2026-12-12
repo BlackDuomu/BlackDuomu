@@ -2,6 +2,8 @@
 
 I’m a software engineering undergraduate at Beijing University of Technology (2023–2027). I work on wearable sensing, machine learning and the software that connects models to mobile apps.
 
+[Portfolio](https://blackduomu.com/) · [Résumé](https://blackduomu.com/resume/)
+
 ## Selected projects
 
 | Project | What I worked on |
@@ -21,8 +23,4 @@ I’m a software engineering undergraduate at Beijing University of Technology (
 ## Technologies
 
 Python, PyTorch, Java, Spring Boot, SQL, Kotlin, ArkTS, C++, and Qt.
-
-## Portfolio
-
-[Personal portfolio](https://blackduomu.github.io/portfolio/)
 
